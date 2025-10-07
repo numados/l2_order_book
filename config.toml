@@ -1,0 +1,6 @@
+[exchange]
+depth_limit = 20
+instrument = "BTC-USD"
+
+[provider]
+name = "Bitstamp"
